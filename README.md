@@ -12,3 +12,4 @@ SemanticAI is an intelligent document search platform that combines semantic sea
 https://semanticsearchai.netlify.app/
 # Screen Recording 
 https://drive.google.com/file/d/1ca-xu-Py2bGUDI0Jc9b1SiQEyFhIQP6Y/view?usp=sharing
+https://github.com/haavish008/Semantic-AI
