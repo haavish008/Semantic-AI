@@ -1,0 +1,33 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+
+# Deep Learning and NLP
+torch
+transformers
+sentence-transformers
+
+# Vector Search and Information Retrieval
+faiss-cpu
+rank-bm25
+
+# Data Processing
+numpy
+pandas
+scikit-learn
+
+# Document Processing
+pymupdf
+python-docx
+
+# Database
+sqlalchemy
+
+# Testing
+pytest
+httpx

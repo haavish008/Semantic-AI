@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+
+# System files
+.DS_Store
+*.log
+
+# Private data and runtime storage
+data/
+storage/
+results/
+backups/
+
+# Local model files
+models/
+# Backup and temporary source files
+*_backup*
+*.backup*
+*.broken-backup
+*.save
