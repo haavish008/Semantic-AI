@@ -10,3 +10,5 @@ SemanticAI is an intelligent document search platform that combines semantic sea
 7. Model Evaluation: Evaluates retrieval performance using Precision@K, Recall@K, MRR and NDCG.
 # link
 https://semanticsearchai.netlify.app/
+# Screen Recording 
+https://drive.google.com/file/d/1ca-xu-Py2bGUDI0Jc9b1SiQEyFhIQP6Y/view?usp=sharing
